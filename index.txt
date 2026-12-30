@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스마트러닝센터학원 | 당진 초중고 영어·수학 학원</title>
+<meta name="description" content="당진 계성초등학교 운동장 앞 스마트러닝센터학원. 초등 전과목, 중·고등 영어·수학을 개인 지도와 그룹 지도로 가르칩니다. 상담 041-352-3773">
+<meta name="claude:search" content="당진의 초·중·고 학원 홈페이지 초안입니다. 학원 소개, 학년별 수업 안내, 원장 소개와 강사진, 학원 소식, 내신 성과와 대학 진학 실적, 오시는 길과 전화·문자 상담이 한 페이지에 있습니다. 진한 파랑 바탕에 민트와 주황 포인트, 굵은 포스터 글씨와 학원 로고가 들어간 학원 랜딩 페이지입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1628);
+--ink:light-dark(#1b2333,#f1f4fb);
+--soft:light-dark(#475266,#b8c3d8);
+--navy:#1b3358;
+--blue:#1a3ad6;
+--blue-deep:#0f1f8a;
+--mint:#4ff0c4;
+--orange:#ff7a1f;
+--hot:#ff5a1f;
+--band:light-dark(#eefaf5,#112335);
+--card:light-dark(#ffffff,#15243f);
+--line:light-dark(#dde3f0,#263756);
+--memo:light-dark(#fff4d6,#3a3115);
+--memo-line:light-dark(#e6b94a,#a9842a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3{margin:0;line-height:1.12}
+h2{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.25}
+h3{font-size:20px;font-weight:900}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(44px,6vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{display:inline-block;background:light-dark(#e6edff,#1d2f5c);color:var(--blue);font-weight:700;font-size:14px;border-radius:999px;padding:4px 14px;margin-bottom:12px}
+:root[data-theme=dark] .kick{color:var(--mint)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kick{color:var(--mint)}}
+.lead{color:var(--ink);opacity:.86;margin-top:14px;max-width:58ch;font-size:18px;line-height:1.8}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+.draft{background:var(--memo);border-bottom:1px solid var(--memo-line);font-size:14px;text-align:center;padding:8px 16px;color:light-dark(#3a2f10,#f5e9c6)}
+
+/* 머리글 */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px 20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:block;background:#fff;border-radius:8px;padding:4px 8px;flex:none}
+.logo img{height:36px;width:auto}
+nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto}
+nav a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
+nav a:hover{background:var(--band)}
+.hcta{flex:none;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:10px 16px;min-height:44px;display:flex;align-items:center}
+@media(max-width:900px){nav{order:3;width:100%;margin-left:0}.hcta{margin-left:auto}}
+
+/* 첫 화면 */
+.hero{background:linear-gradient(160deg,#2f5bf0 0%,#1a3ad6 60%,#1730b8 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero::before{width:420px;height:420px;right:-120px;top:-140px;background:rgba(79,240,196,.18)}
+.hero::after{width:300px;height:300px;left:-90px;bottom:-130px;background:rgba(255,122,31,.18)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,60px);align-items:center}
+.where{display:inline-block;background:rgba(255,255,255,.14);border-radius:999px;padding:5px 14px;font-size:15px}
+.hero h1{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(46px,7.6vw,84px);line-height:1.08;margin:18px 0 14px;letter-spacing:.01em;-webkit-text-stroke:6px #0a1460;paint-order:stroke fill;text-shadow:5px 7px 0 #0a1460}
+.hero h1 span{display:block;color:#4dffc9}
+.claim{font-weight:700;font-size:clamp(17px,2vw,20px);color:#ffd27a}
+.claim b{color:var(--hot);background:#fff;border-radius:6px;padding:0 6px;margin-right:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:2px solid rgba(255,255,255,.5);border-radius:10px;padding:5px 12px;font-weight:700;font-size:15px}
+.chips span.m{background:var(--mint);border-color:var(--mint);color:#06233a}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;min-height:60px;padding:10px 26px;border-radius:999px;text-decoration:none;font-weight:900;font-size:17px;line-height:1.3}
+.btn small{font-weight:500;font-size:15px;letter-spacing:.01em}
+.btn.o{background:var(--orange);color:#1d0b00;box-shadow:0 8px 18px rgba(180,76,5,.35)}
+.btn.w{background:#fff;color:var(--blue-deep);box-shadow:0 8px 18px rgba(10,20,96,.3)}
+.poster{border-radius:26px;box-shadow:0 22px 44px rgba(6,14,70,.35);border:6px solid #fff;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;max-width:470px;justify-self:center}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.poster{max-width:360px}}
+
+/* 빠른 메뉴 */
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:1240px;margin:-34px auto 0;padding:0 max(5vw,16px);position:relative;z-index:2}
+.quick a{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;text-decoration:none;display:flex;gap:12px;align-items:center;min-height:76px;box-shadow:0 8px 20px rgba(15,31,138,.12)}
+.quick svg{flex:none;width:40px;height:40px}
+.quick b{display:block;font-size:16px}
+.quick span{font-size:13px;color:var(--soft)}
+@media(max-width:760px){.quick{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:-26px}}
+
+/* 소개 */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.eq{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.1fr);gap:10px;align-items:center;text-align:center}
+.eq div{border-radius:20px;padding:24px 12px;background:var(--band)}
+.eq div b{display:block;font-family:"Jua",sans-serif;font-weight:400;font-size:30px;margin-bottom:4px}
+.eq div span{font-size:15px;color:var(--ink);opacity:.8}
+.eq div.r{background:var(--navy);color:#fff}
+.eq div.r b{font-size:clamp(40px,5vw,52px);line-height:1;letter-spacing:.03em;margin-bottom:6px}
+.eq div.r span{color:#dfe7f6;opacity:1}
+.eq em{font-style:normal;font-family:"Jua",sans-serif;font-size:30px;color:var(--orange)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.facts div{border-radius:22px;padding:18px 16px;color:#16223a;box-shadow:0 6px 16px rgba(20,40,90,.08);display:flex;flex-direction:column;gap:2px}
+.facts .f1{background:linear-gradient(150deg,#fff6c9,#ffe58a)}
+.facts .f2{background:linear-gradient(150deg,#dff1ff,#b8dcff)}
+.facts .f3{background:linear-gradient(150deg,#dcfff1,#a9f2d6)}
+.facts i{font-style:normal;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:20px;margin-bottom:8px}
+.facts b{display:block;font-family:"Jua",sans-serif;font-weight:400;font-size:26px;line-height:1.2}
+.facts span{font-size:16px;font-weight:700;color:#2a3550}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.eq{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.eq div.r{grid-column:1/-1}.eq em.eqs{display:none}.facts{grid-template-columns:minmax(0,1fr)}}
+
+.memo{background:var(--memo);border:2px dashed var(--memo-line);border-radius:14px;padding:14px 18px;font-size:15px;color:light-dark(#3a2f10,#f5e9c6)}
+.memo b{display:block;margin-bottom:2px}
+.memo ul{margin:6px 0 0;padding-left:20px}
+
+/* 수업 */
+.classes{background:var(--band)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.tabs button{font:inherit;font-weight:700;font-size:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 22px;min-height:46px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.panel{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.panel[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 6px 18px rgba(20,40,90,.06)}
+.card .who{font-size:15px;color:var(--soft)}
+.note2{margin-top:16px;font-size:16px;color:var(--ink);opacity:.85}
+.card h3{font-family:"Jua",sans-serif;font-weight:400;font-size:30px;margin:6px 0 14px}
+.subj{display:flex;flex-wrap:wrap;gap:8px}
+.subj span{background:var(--mint);color:#06233a;border-radius:10px;padding:7px 14px;font-weight:900}
+.way{display:grid;gap:12px;align-content:start}
+.way div{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:18px;background:var(--band)}
+.way svg{flex:none;width:48px;height:48px}
+.way .wt{color:var(--ink);font-weight:700;font-size:16px;margin:2px 0 8px}
+.way ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.way li{font-size:16px;color:var(--ink);opacity:.85}
+.way b{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:22px}
+@media(max-width:760px){.panel{grid-template-columns:minmax(0,1fr)}}
+.panel .full{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.panel .full{grid-template-columns:minmax(0,1fr)}}
+.kid{background:light-dark(#fff3b8,#3b3412);border:0;border-radius:28px;position:relative}
+.kid h3{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:32px;color:light-dark(#1a3ad6,#ffe27a)}
+.kid .who{color:light-dark(#6b5a12,#e8d9a0)}
+.prog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pg{border-radius:22px;padding:18px;color:#16223a}
+.pg.en{background:#bfe9ff;transform:rotate(-1.2deg)}
+.pg.all{background:#c8f7e4;transform:rotate(1deg)}
+.pg .pic{display:inline-grid;place-items:center;width:84px;height:76px;background:#fff;border-radius:18px;margin-bottom:8px;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+.pg .pic img{width:66px;height:auto}
+.pg small{display:inline-block;background:#fff;border-radius:999px;padding:1px 10px;font-weight:700;font-size:13px}
+.pg b{display:block;font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:24px;margin:6px 0 4px}
+.pg p{font-size:16px}
+.pg .tag{font-weight:700;font-size:17px;line-height:1.5;margin-bottom:10px}
+.pg ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pg li{position:relative;padding-left:26px;font-size:16px;line-height:1.55}
+.pg li::before{content:"";position:absolute;left:2px;top:.35em;width:16px;height:16px;border-radius:50%;background:#fff}
+.pg li::after{content:"";position:absolute;left:7px;top:calc(.35em + 4px);width:4px;height:7px;border:solid #1a3ad6;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.pg.all li::after{border-color:#0b8a63}
+.pg .by{margin-top:12px;font-size:14px;opacity:.75}
+@media(max-width:520px){.prog{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.pg{transform:none}}
+.road{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.road li{display:flex;gap:12px;align-items:flex-start}
+.road em{font-style:normal;flex:none;background:var(--blue);color:#fff;font-weight:900;font-size:14px;border-radius:8px;padding:3px 10px;margin-top:2px}
+.road li+li em{background:var(--orange);color:#1d0b00}
+.road b{display:block;font-size:18px}
+.road span{display:block;font-size:14px;color:var(--soft)}
+.road p{font-size:15px;margin-top:4px}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:10px;margin-top:14px;max-width:420px;padding-top:34px}
+.st{border-radius:16px;padding:12px 10px;text-align:center;box-shadow:0 8px 18px rgba(20,40,120,.12);display:flex;flex-direction:column;justify-content:flex-end}
+.st small{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;opacity:.85}
+.st b{display:block;font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:19px;line-height:1.2;margin-top:2px;word-break:keep-all}
+.st.s1{height:78px;background:linear-gradient(160deg,#eaf8ff,#cfe9ff);color:#16306e}
+.st.s2{height:104px;background:linear-gradient(160deg,#6f9bff,#2f5bf0);color:#fff}
+.st.s3{height:132px;background:linear-gradient(160deg,#27407a,#0f1f4f);color:#fff}
+.st.s3 b{color:#4dffc9}
+.rise{position:absolute;left:0;right:0;top:-4px;width:100%;height:44px;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(255,106,31,.25))}
+.rise{overflow:visible}
+@media(max-width:760px){.hcta{display:none}header .wrap{gap:4px 12px;padding:8px 16px}.logo img{height:30px}nav a{font-size:14px;padding:8px 10px;min-height:40px}}
+@media(max-width:600px){.road li{flex-direction:column;gap:6px}.road li>div{width:100%}.steps{max-width:none;gap:8px}.st{padding:10px 4px}.st b{font-size:clamp(14px,4.3vw,18px)}.lvcap{text-align:center}}
+.hwin{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:linear-gradient(120deg,#1a3ad6,#2f5bf0);color:#fff;border-radius:22px;padding:16px 22px}
+.hwin span{background:#4dffc9;color:#06233a;font-weight:900;font-size:14px;border-radius:999px;padding:3px 12px}
+.hwin b small{font-family:"Noto Sans KR",sans-serif;font-size:14px;opacity:.85;margin-left:4px}
+.hwin b{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:20px}
+.etag{font-weight:700;font-size:17px;margin-bottom:14px}
+.eng{display:grid;gap:10px}
+.ei{display:flex;gap:14px;align-items:center;background:var(--band);border-radius:18px;padding:14px 16px}
+.ei svg{flex:none;width:44px;height:44px}
+.ei b{display:block;font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:20px}
+.ei p{font-size:16px;color:var(--ink);opacity:.85}
+.lvcap{font-size:14px!important;color:var(--soft);margin-top:10px!important}
+
+/* 강사진 */
+.teachers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.teachers div{border:2px dashed var(--line);border-radius:18px;padding:22px;display:flex;gap:14px;align-items:center;background:var(--card)}
+.teachers i{flex:none;width:64px;height:64px;border-radius:50%;background:var(--band);display:grid;place-items:center;font-style:normal;color:var(--soft);font-size:13px}
+.teachers b{display:block}
+.teachers .dir{grid-column:1/-1;border:2px solid var(--navy);background:var(--navy);color:#fff;align-items:flex-start}
+.teachers .dir i{background:rgba(255,255,255,.14);color:#c7d3ea}
+.teachers .dir b{font-family:"Jua",sans-serif;font-weight:400;font-size:26px}
+.teachers .dir ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.teachers .dir li{display:flex;gap:10px;align-items:baseline;font-size:16px;font-weight:500}
+.teachers .dir em{font-style:normal;flex:none;background:var(--mint);color:#06233a;font-weight:900;font-size:13px;border-radius:6px;padding:1px 8px}
+.teachers span{font-size:14px;color:var(--soft)}
+.teachers i.av{background:#fff;border:2px solid var(--line);overflow:hidden}
+.teachers i.av img{width:46px;height:auto}
+.teachers .dir i.slc{width:96px;height:96px;background:#1b3358;border:3px solid rgba(255,255,255,.45)}
+@media(max-width:520px){.teachers .dir i.slc{width:80px;height:80px}}
+.teachers i.slc img{width:100%;height:100%;object-fit:cover}
+.teachers .tch{border:1px solid var(--line);align-items:flex-start;box-shadow:0 6px 18px rgba(20,40,90,.06)}
+.teachers .tch b{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:22px}
+.teachers .tch ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.teachers .tch li{display:flex;gap:10px;align-items:baseline;font-size:16px}
+.teachers .tch em{font-style:normal;flex:none;background:light-dark(#e6edff,#1d2f5c);color:var(--blue);font-weight:900;font-size:13px;border-radius:6px;padding:1px 8px}
+@media(max-width:860px){.teachers{grid-template-columns:minmax(0,1fr)}}
+
+/* 시간표 */
+.sched{background:var(--band)}
+.split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:22px;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:12px 10px;text-align:center}
+thead th{background:var(--navy);color:#fff;font-weight:700}
+tbody th{background:var(--band);font-weight:700;white-space:nowrap}
+td{color:var(--soft);font-size:14px}
+.notice{list-style:none;margin:22px 0 0;padding:0;background:var(--card);border-radius:16px;border:1px solid var(--line)}
+.notice li{border-bottom:1px solid var(--line);padding:14px 16px;display:flex;gap:12px}
+.notice li:last-child{border-bottom:0}
+.notice em{font-style:normal;flex:none;background:var(--orange);color:#1d0b00;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;height:fit-content}
+.notice span{color:var(--ink)}
+.notice .nd{flex:none;min-width:9.5em;font-weight:700;color:var(--blue)}
+:root[data-theme=dark] .notice .nd{color:var(--mint)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .notice .nd{color:var(--mint)}}
+@media(max-width:520px){.notice li{flex-wrap:wrap}.notice .nd{min-width:0}}
+.more{display:inline-flex;margin-top:14px;font-weight:700;color:var(--blue);min-height:44px;align-items:center}
+:root[data-theme=dark] .more{color:var(--mint)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .more{color:var(--mint)}}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* 후기·성과 */
+.empty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.empty div{border:2px dashed var(--line);border-radius:18px;padding:22px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;background:var(--card)}
+.empty b{font-family:"Jua",sans-serif;font-weight:400;font-size:24px}
+.empty b small{display:block;font-family:"Noto Sans KR",sans-serif;font-size:14px;color:var(--orange);font-weight:700}
+.empty span{color:var(--soft);font-size:14px}
+.empty.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.empty.two{grid-template-columns:minmax(0,1fr)}}
+.empty .score{border:0;background:#fff4ea;color:#2a1a0c;justify-content:flex-start;gap:4px}
+.score .stag{font-size:16px;font-weight:900;color:#e0600f;margin-bottom:4px}
+.empty .score b{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,38px);color:#2a1a0c;line-height:1.25}
+.empty .score b em{font-style:normal;color:#e0600f}
+.score .sc{font-size:18px;font-weight:700;color:#4a3020;margin-top:8px}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bars li{display:grid;grid-template-columns:3em minmax(0,1fr) auto;align-items:center;gap:12px}
+.empty .score .bl{font-size:16px;font-weight:700;color:#2a1a0c}
+.bars .bt{height:14px;border-radius:999px;background:#ffe0c7;overflow:hidden;display:block}
+.bars .bt i{display:block;height:100%;border-radius:999px;background:#ff7a1f}
+.empty .score .bv{font-family:"Jua","Noto Sans KR",sans-serif;font-size:22px;color:#e0600f}
+.empty .won{border:2px solid var(--blue);background:var(--blue);color:#fff;justify-content:flex-start;gap:14px}
+.empty .won b small{color:var(--mint)}
+.adm{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.adm li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.12);border-radius:12px;padding:10px 12px}
+.adm em{font-style:normal;font-family:"Jua",sans-serif;font-size:20px;color:var(--mint);flex:none}
+.empty .adm span small{display:block;font-size:14px;font-weight:500;opacity:.85}
+.empty .adm span{color:#fff;font-size:16px;font-weight:700}
+@media(max-width:860px){.empty{grid-template-columns:minmax(0,1fr)}}
+
+/* 상담·오시는 길 */
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:start}
+.contact .lead{color:#c7d3ea}
+.big{display:grid;gap:12px;margin-top:24px}
+.big a{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;border-radius:16px;padding:18px 20px;text-decoration:none;min-height:68px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22)}
+.big a.o{background:var(--orange);border-color:var(--orange);color:#1d0b00}
+.big span{font-weight:700}
+.big b{font-family:"Jua",sans-serif;font-weight:400;font-size:clamp(24px,3vw,30px);letter-spacing:.02em}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a{border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px 14px;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.note{font-size:14px;color:#c7d3ea;margin-top:12px}
+.map{border-radius:18px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 12px,rgba(255,255,255,.09) 12px 24px);border:2px dashed rgba(255,255,255,.35);min-height:220px;display:grid;place-items:center;text-align:center;padding:20px;margin-top:24px}
+.map b{font-size:18px}
+.addr{margin-top:10px;font-size:17px;color:#e3eaf7}
+.addr .mark{display:block;color:var(--mint);font-size:20px;margin-bottom:2px}
+.mapbtn{display:inline-flex;align-items:center;min-height:46px;margin-top:14px;padding:10px 18px;border-radius:12px;background:#03b26c;color:#fff;font-weight:700;text-decoration:none}
+.map span{display:block;font-size:14px;color:#c7d3ea;margin-top:4px}
+.contact .memo{margin-top:14px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:light-dark(#f1efe9,#0a1322);padding:44px max(5vw,16px) 96px;font-size:15px;color:var(--soft);border-top:1px solid var(--line)}
+.fwrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 48px;align-items:start}
+footer .logo{display:inline-block}
+footer .logo img{height:38px}
+.fname{margin-top:12px;font-weight:900;color:var(--ink);font-size:17px}
+.fname span{display:block;font-weight:500;font-size:13px;color:var(--soft)}
+.fnav{display:flex;flex-wrap:wrap;gap:0 6px;margin:16px 0 0 -10px}
+.fnav a{text-decoration:none;padding:8px 10px;min-height:40px;display:inline-flex;align-items:center;color:var(--soft)}
+.fnav a:hover{color:var(--ink)}
+.sns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.sns .s{position:relative;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;text-decoration:none}
+.sns svg{width:24px;height:24px}
+.s.blog{background:#03b26c}.s.place{background:#1a3ad6}
+.s.insta{background:linear-gradient(135deg,#f9a03f,#e1306c 55%,#833ab4)}
+.s.tistory{background:#ff5a1f}
+.s.soon{opacity:.45}
+.s i{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-style:normal;font-size:11px;white-space:nowrap;color:var(--soft)}
+.finfo{margin:0;display:grid;gap:8px}
+.finfo div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px}
+.finfo dt{font-weight:700;color:var(--ink)}
+.finfo dd{margin:0}
+.finfo a{text-decoration:none}
+.need{color:light-dark(#b07d10,#e6b94a)}
+.copy{max-width:1240px;margin:36px auto 0;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:820px){.fwrap{grid-template-columns:minmax(0,1fr)}}
+
+/* 휴대폰 하단 상담 바 */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr;gap:8px;padding:8px max(12px,env(safe-area-inset-left,0px)) calc(8px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.bar a{display:flex;justify-content:center;align-items:center;gap:6px;min-height:50px;border-radius:12px;text-decoration:none;font-weight:900}
+.bar a.o{background:var(--orange);color:#1d0b00}
+.bar a.b{background:var(--blue);color:#fff}
+@media(max-width:760px){.bar{display:grid}}
+@media(min-width:761px){footer{padding-bottom:28px}}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="스마트러닝센터학원 처음으로"><img src="logo.png" alt="SLC Smart Learning Center 로고" width="483" height="108"></a>
+    <nav aria-label="페이지 메뉴">
+      <a href="#about">학원 소개</a>
+      <a href="#classes">수업 안내</a>
+      <a href="#teachers">강사진</a>
+      <a href="#news">학원 소식</a>
+      <a href="#reviews">성과</a>
+      <a href="#contact">상담·오시는 길</a>
+    </nav>
+    <a class="hcta" href="tel:041-352-3773">상담 041-352-3773</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <span class="where">충남 당진 · 스마트러닝센터학원</span>
+      <h1>학원에<span>과외를 더하다</span></h1>
+      <div class="chips"><span class="m">중·고등 영어·수학</span><span class="m">초등 전과목</span><span>개인 지도</span><span>그룹 지도</span></div>
+      <div class="cta">
+        <a class="btn o" href="tel:041-352-3773">교육 문의 전화<small>041-352-3773</small></a>
+        <a class="btn w" href="sms:010-9320-2308">문자 상담<small>010-9320-2308</small></a>
+      </div>
+    </div>
+    <img class="poster" src="poster-final.png" alt="학원 홍보 포스터: 영수 개인 지도, 그룹 지도, 중/고등. 학원에 과외를 더하다. 스마트러닝센터학원, 교육문의 041-352-3773, 문자상담 010-9320-2308" width="745" height="745">
+  </div>
+</section>
+
+<div class="quick">
+  <a href="tel:041-352-3773">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ff7a1f"/><path d="M14 11c1.5 0 2.5 3.5 2.5 4.5S15 17.5 15 18.5c1 2.5 4 5.5 6.5 6.5 1 0 2-1.5 3-1.5s4.5 1 4.5 2.5-1.5 3.5-3.5 3.5C18 29.5 10.5 22 10.5 14.5 10.5 12.5 12.5 11 14 11z" fill="#fff"/></svg>
+    <div><b>전화 상담</b><span>041-352-3773</span></div>
+  </a>
+  <a href="sms:010-9320-2308">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#1a3ad6"/><path d="M10 13h20v12H18l-5 4v-4h-3z" fill="#fff"/><circle cx="15.5" cy="19" r="1.6" fill="#1a3ad6"/><circle cx="20" cy="19" r="1.6" fill="#1a3ad6"/><circle cx="24.5" cy="19" r="1.6" fill="#1a3ad6"/></svg>
+    <div><b>문자 상담</b><span>010-9320-2308</span></div>
+  </a>
+  <a href="#news">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#4ff0c4"/><rect x="11" y="12" width="18" height="17" rx="3" fill="#fff"/><rect x="11" y="12" width="18" height="5" rx="2" fill="#1b3358"/><rect x="14" y="20" width="4" height="3" fill="#1b3358"/><rect x="21" y="20" width="4" height="3" fill="#ff7a1f"/><rect x="14" y="24.5" width="4" height="3" fill="#1b3358"/></svg>
+    <div><b>학원 소식</b><span>방학·행사 안내</span></div>
+  </a>
+  <a href="#contact">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#1b3358"/><path d="M20 9a7 7 0 0 1 7 7c0 5.5-7 14-7 14s-7-8.5-7-14a7 7 0 0 1 7-7z" fill="#4ff0c4"/><circle cx="20" cy="16" r="2.6" fill="#1b3358"/></svg>
+    <div><b>오시는 길</b><span>계성초 운동장 앞</span></div>
+  </a>
+</div>
+
+<section id="about" class="band">
+  <div class="wrap intro">
+    <div>
+      <p class="kick">학원 소개</p>
+      <h2>과외처럼 꼼꼼하게,<br>학원처럼 체계적으로</h2>
+      <p class="lead">초등부터 고등까지, 한 곳에서 꾸준히 이어 배웁니다. 아이에게 꼭 맞춘 개인 지도와 함께 성장하는 그룹 지도로, 학원의 체계 위에 과외의 꼼꼼함을 더했습니다.</p>
+      <div class="facts">
+        <div class="f1"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 19l1.2-4.2L15.6 5.4a2 2 0 0 1 2.8 0l.2.2a2 2 0 0 1 0 2.8L9.2 17.8z" fill="#ff9a1f"/><path d="M5 19l4.2-1.2-3-3z" fill="#16223a"/></svg></i><b>초등</b><span>전과목</span></div>
+        <div class="f2"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 6c3-1.5 6-1.5 9 .6v12.4c-3-2-6-2-9-.6z" fill="#2f5bf0"/><path d="M21 6c-3-1.5-6-1.5-9 .6v12.4c3-2 6-2 9-.6z" fill="#6f9bff"/></svg></i><b>중·고등</b><span>영어 · 수학</span></div>
+        <div class="f3"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="8" cy="8" r="3.2" fill="#0b8a63"/><circle cx="16.5" cy="9" r="2.8" fill="#33c9a0"/><path d="M2 20c.5-4 3-6 6-6s5.5 2 6 6z" fill="#0b8a63"/><path d="M12.5 20c.4-3.3 2.2-5 4-5s3.6 1.7 4 5z" fill="#33c9a0"/></svg></i><b>2가지 수업</b><span>개인 지도 · 그룹 지도</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="eq" aria-label="학원 더하기 과외는 스마트러닝센터학원">
+        <div><b>학원</b><span>체계적인 과정</span></div>
+        <em aria-hidden="true">+</em>
+        <div><b>과외</b><span>학생 맞춤 지도</span></div>
+        <em class="eqs" aria-hidden="true">=</em>
+        <div class="r"><b>SLC</b><span>스마트러닝센터학원</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="classes" class="classes band">
+  <div class="wrap">
+    <p class="kick">수업 안내</p>
+    <h2>학년별 수업</h2>
+    <div class="tabs" role="tablist" aria-label="학년 선택">
+      <button role="tab" id="t-e" aria-controls="p-e" aria-selected="false">초등부</button>
+      <button role="tab" id="t-m" aria-controls="p-m" aria-selected="true">중등부</button>
+      <button role="tab" id="t-h" aria-controls="p-h" aria-selected="false">고등부</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-e" aria-labelledby="t-e" hidden>
+      <div class="card kid">
+        <p class="who">초등학생</p>
+        <h3>초등부는 즐겁게, 꾸준하게!</h3>
+        <div class="prog">
+          <div class="pg en">
+            <span class="pic"><img src="ingri.png" alt="잉그리 캐릭터" width="92" height="71"></span>
+            <small>영어</small><b>비상잉글리시아이</b>
+            <p class="tag">영어를 모국어처럼, 보고 듣고 말하며 자연스럽게!</p>
+            <ul>
+              <li>미국·뉴질랜드 등 현지에서 찍은 스토리 영상 1,400여 편으로 살아 있는 영어</li>
+              <li>교재와 스마트 학습으로 듣기·말하기·읽기·쓰기를 고르게</li>
+              <li>파닉스부터 초등 문법까지, 실력에 맞춘 1:1 코칭</li>
+              <li>내 이야기를 쓰고 말해 보는 e-포트폴리오</li>
+            </ul>
+            <p class="by">비상교육이 만든 영어 프로그램</p>
+          </div>
+          <div class="pg all">
+            <span class="pic"><img src="tclass.png" alt="T클래스 로고" width="92" height="83"></span>
+            <small>전과목</small><b>T클래스</b>
+            <p class="tag">진단부터 분석까지, 우리 아이만의 1:1 전 과목 공부!</p>
+            <ul>
+              <li>진단 → 학습 → 평가 → 분석, 4단계로 빈틈없이</li>
+              <li>국어·수학·사회·과학·통합교과, 수학은 더 탄탄하게</li>
+              <li>종이 교재와 디지털 학습을 함께</li>
+              <li>선생님의 1:1 코칭과 정기 학습 상담</li>
+            </ul>
+            <p class="by">천재교과서가 만든 초등 전 과목 프로그램</p>
+          </div>
+        </div>
+      </div>
+      <div class="card way" data-way></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-m" aria-labelledby="t-m">
+      <div class="card">
+        <p class="who">중학생</p>
+        <h3>중등 수학</h3>
+        <ol class="road">
+          <li><em>선행</em><div><b>바빠</b><span>바쁜 중2를 위한 빠른 연산</span><p>쉬운 교재로 개념과 연산을 빠르게 앞서 익혀요.</p></div></li>
+          <li><em>시험 대비</em><div><b>학생 레벨에 맞춘 교재</b><p>실력에 따라 백발백중, 쎈, 블랙라벨까지 풀어요.</p>
+            <div class="steps" aria-label="레벨에 따른 교재 단계: 1단계 백발백중, 2단계 쎈, 3단계 블랙라벨">
+              <div class="st s1"><small>STEP 1</small><b>백발백중</b></div>
+              <div class="st s2"><small>STEP 2</small><b>쎈</b></div>
+              <div class="st s3"><small>STEP 3</small><b>블랙라벨</b></div>
+              <svg class="rise" viewBox="0 0 300 50" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#ffb37a"/><stop offset="1" stop-color="#ff6a1f"/></linearGradient><marker id="rh" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 L2.5 5 Z" fill="#ff6a1f"/></marker></defs><path d="M28 44 Q 150 44 262 12" fill="none" stroke="url(#rg)" stroke-width="5" stroke-linecap="round" marker-end="url(#rh)"/><circle cx="28" cy="44" r="5" fill="#ffb37a"/></svg>
+            </div>
+            <p class="lvcap">실력이 오르는 만큼 한 단계씩 올라가요</p></div></li>
+        </ol>
+      </div>
+      <div class="card">
+        <p class="who">중학생</p>
+        <h3>중등 영어</h3>
+        <p class="etag">듣고, 외우고, 풀면서 내신 영어를 탄탄하게!</p>
+        <div class="eng">
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="4" fill="#2f5bf0"/><rect x="11" y="6" width="22" height="28" rx="4" fill="#6f9bff"/><text x="22" y="25" text-anchor="middle" font-family="Jua, sans-serif" font-size="12" fill="#fff">ABC</text></svg>
+            <div><b>단어 시험</b><p>꾸준한 단어 시험으로 어휘를 차곡차곡 쌓아요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 24v-4a12 12 0 0 1 24 0v4" fill="none" stroke="#0b8a63" stroke-width="3"/><rect x="5" y="22" width="8" height="12" rx="3" fill="#33c9a0"/><rect x="27" y="22" width="8" height="12" rx="3" fill="#33c9a0"/></svg>
+            <div><b>리스닝</b><p>듣기 연습으로 영어 소리에 귀가 익숙해져요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="5" width="26" height="30" rx="4" fill="#ffd9b8"/><path d="M12 14l3 3 6-6M12 25l3 3 6-6" fill="none" stroke="#ff7a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 15h5M24 26h5" stroke="#b44c05" stroke-width="2.5" stroke-linecap="round"/></svg>
+            <div><b>문제 풀이</b><p>문제를 풀며 배운 내용을 확인하고 시험에 대비해요.</p></div></div>
+        </div>
+      </div>
+      <div class="card way full" data-way></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-h" aria-labelledby="t-h" hidden>
+      <div class="hwin full"><span>진학 실적</span><b>2025 충북대학교 수의학과 <small>손○호 · 호서고</small></b><b>2026 단국대학교 화학공학과 <small>호서고 졸업생</small></b></div>
+      <div class="card">
+        <p class="who">고등학생</p>
+        <h3>고등 수학</h3>
+        <p class="etag">개념부터 심화까지, 내 수준에 맞춰 한 걸음씩!</p>
+        <div class="eng">
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="#cfe9ff"/><path d="M12 22h16M20 14v16" stroke="#2f5bf0" stroke-width="3.5" stroke-linecap="round"/></svg>
+            <div><b>개념 다지기</b><p>개념을 정확히 이해하고 기본 문제로 탄탄하게 다져요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="6" width="24" height="28" rx="4" fill="#ffd9b8"/><path d="M13 15h14M13 21h14M13 27h8" stroke="#ff7a1f" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <div><b>내신 대비</b><p>학교 시험 범위에 맞춰 기출 유형까지 꼼꼼히 준비해요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32 L16 20 L22 26 L32 10" fill="none" stroke="#0b8a63" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 10h7v7" fill="none" stroke="#0b8a63" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><b>심화 문제 풀이</b><p>실력에 따라 어려운 문제까지 도전하며 한 단계 올라가요.</p></div></div>
+        </div>
+      </div>
+      <div class="card">
+        <p class="who">고등학생</p>
+        <h3>고등 영어</h3>
+        <p class="etag">외우고, 듣고, 풀면서 내신과 수능 영어를 함께!</p>
+        <div class="eng">
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="4" fill="#2f5bf0"/><rect x="11" y="6" width="22" height="28" rx="4" fill="#6f9bff"/><text x="22" y="25" text-anchor="middle" font-family="Jua, sans-serif" font-size="12" fill="#fff">ABC</text></svg>
+            <div><b>단어 시험</b><p>꾸준한 단어 시험으로 어려운 지문도 읽히는 어휘력을 길러요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 24v-4a12 12 0 0 1 24 0v4" fill="none" stroke="#0b8a63" stroke-width="3"/><rect x="5" y="22" width="8" height="12" rx="3" fill="#33c9a0"/><rect x="27" y="22" width="8" height="12" rx="3" fill="#33c9a0"/></svg>
+            <div><b>리스닝</b><p>듣기 연습으로 빠른 영어 소리도 놓치지 않아요.</p></div></div>
+          <div class="ei"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="5" width="26" height="30" rx="4" fill="#ffd9b8"/><path d="M12 14l3 3 6-6M12 25l3 3 6-6" fill="none" stroke="#ff7a1f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 15h5M24 26h5" stroke="#b44c05" stroke-width="2.5" stroke-linecap="round"/></svg>
+            <div><b>문제 풀이</b><p>문제를 풀며 배운 내용을 확인하고 시험에 대비해요.</p></div></div>
+        </div>
+      </div>
+      <div class="card way full" data-way></div>
+    </div>
+  </div>
+</section>
+
+<section id="teachers" class="band">
+  <div class="wrap">
+    <p class="kick">강사진</p>
+    <h2>가르치는 선생님</h2>
+    <p class="lead">검정고시를 거쳐 수학과에 차석으로 들어간 원장님이, 아동심리상담사 1급 자격으로 아이의 마음까지 함께 살핍니다.</p>
+    <div class="teachers">
+      <div class="dir"><i class="av slc"><img src="slc-icon.png" alt="SLC 로고" width="97" height="108"></i><section><b>원장님</b>
+        <ul>
+          <li><em>담당</em>중·고등 수학</li>
+          <li><em>학력</em>고졸 검정고시 합격 후 대전대학교 수학과 차석 입학</li>
+          <li><em>자격</em>아동심리상담사 1급 (한국자격검정진흥원, 2017년 취득)</li>
+        </ul></section></div>
+      <div class="tch"><i class="av"><img src="tclass.png" alt="T클래스 로고" width="92" height="83"></i><section><b>초등 선생님</b>
+        <ul><li><em>담당</em>초등 전과목</li><li><em>자격</em>자기주도학습지도사 1급</li></ul></section></div>
+      <div class="tch"><i class="av"><img src="ingri.png" alt="잉그리 캐릭터" width="92" height="71"></i><section><b>영어 선생님</b>
+        <ul><li><em>담당</em>초·중·고 영어</li></ul></section></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" class="sched band">
+  <div class="wrap">
+    <p class="kick">학원 소식</p>
+    <h2>새로운 소식</h2>
+    <ul class="notice">
+      <li><em>방학</em><b class="nd">2027.1.27 ~ 1.29</b><span>학원 겨울방학</span></li>
+      <li><em>행사</em><b class="nd">2027.2.3</b><span>겨울방학 스마트 페스티벌</span></li>
+    </ul>
+    <a class="more" href="https://blog.naver.com/smartlearningcenter">학원 블로그에서 소식 더 보기</a>
+  </div>
+</section>
+
+<section id="reviews" class="band">
+  <div class="wrap">
+    <p class="kick">성과</p>
+    <h2>꾸준함이 만든 결과</h2>
+    <p class="lead">학교 시험부터 대학 진학까지, 우리 학생들이 직접 만든 결과예요.</p>
+    <div class="empty two">
+      <div class="score">
+        <p class="stag">내신 성과</p>
+        <b>기말고사 영어·수학<br><em>100점</em></b>
+        <p class="sc">당진중학교 1학년 · 2026년 2학기</p></div>
+      <div class="won"><b><small>성과</small>대학 진학 실적</b>
+        <ul class="adm">
+          <li><em>2025</em><span>충북대학교 수의학과<small>손○호 · 호서고</small></span></li>
+          <li><em>2026</em><span>단국대학교 화학공학과<small>호서고 졸업생</small></span></li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact band">
+  <div class="wrap">
+    <div>
+      <p class="kick" style="color:var(--mint);background:rgba(255,255,255,.12)">상담 문의</p>
+      <h2>지금 상담받아 보세요</h2>
+      <p class="lead">수업 상담과 등록 문의는 전화나 문자로 남겨 주세요.</p>
+      <div class="big">
+        <a class="o" href="tel:041-352-3773"><span>교육 문의</span><b>041-352-3773</b></a>
+        <a href="sms:010-9320-2308"><span>문자 상담</span><b>010-9320-2308</b></a>
+      </div>
+      <p class="note">버튼이 열리지 않으면 번호를 직접 눌러 걸어 주세요.</p>
+      <div class="links">
+        <a href="https://blog.naver.com/smartlearningcenter">학원 블로그</a>
+        <a href="https://naver.me/GB3GAt8z">네이버 지도·플레이스</a>
+      </div>
+    </div>
+    <div>
+      <p class="kick" style="color:var(--mint);background:rgba(255,255,255,.12)">오시는 길</p>
+      <h2>당진중앙1로 272-16</h2>
+      <p class="addr"><b class="mark">계성초등학교 운동장 앞</b>충남 당진시 당진중앙1로 272-16 1층</p>
+      <div class="map"><div><b>스마트러닝센터학원</b><span>충남 당진시 당진중앙1로 272-16 1층</span><a class="mapbtn" href="https://naver.me/GB3GAt8z">네이버 지도에서 길 찾기</a></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fwrap">
+    <div class="fl">
+      <a class="logo" href="#top" aria-label="처음으로"><img src="logo.png" alt="SLC Smart Learning Center 로고" width="483" height="108"></a>
+      <p class="fname">스마트러닝센터학원 <span>학원에 과외를 더하다</span></p>
+      <nav class="fnav" aria-label="아래 메뉴">
+        <a href="#about">학원 소개</a><a href="#classes">수업 안내</a><a href="#teachers">강사진</a><a href="#news">학원 소식</a><a href="#reviews">성과</a><a href="#contact">상담·오시는 길</a>
+      </nav>
+      <div class="sns">
+        <a class="s blog" href="https://blog.naver.com/smartlearningcenter" aria-label="학원 블로그" title="학원 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.2L15.6 5.4a2 2 0 0 1 2.8 0l.2.2a2 2 0 0 1 0 2.8L8.2 18.8z" fill="#fff"/><path d="M4 20l4.2-1.2" stroke="#fff" stroke-width="2"/></svg></a>
+        <a class="s place" href="https://naver.me/GB3GAt8z" aria-label="네이버 지도·플레이스" title="네이버 지도·플레이스"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7z" fill="#fff"/><circle cx="12" cy="9" r="2.6" fill="#03b26c"/></svg></a>
+        <span class="s insta soon" title="인스타그램 준비 중"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.8" cy="7.2" r="1.2" fill="#fff"/></svg><i>준비 중</i></span>
+        <span class="s tistory soon" title="티스토리 준비 중"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2" fill="#fff"/><path d="M8 9h8M8 12h8M8 15h5" stroke="#ff5a1f" stroke-width="1.8"/></svg><i>준비 중</i></span>
+      </div>
+    </div>
+    <dl class="finfo">
+      <div><dt>상호</dt><dd>스마트러닝센터학원</dd></div>
+      <div><dt>대표</dt><dd>이경문</dd></div>
+      <div><dt>학원 등록번호</dt><dd>충남당진교육지원청 제528호</dd></div>
+      <div><dt>사업자등록번호</dt><dd>478-99-00167</dd></div>
+      <div><dt>주소</dt><dd>충남 당진시 당진중앙1로 272-16 1층 (계성초등학교 운동장 앞)</dd></div>
+      <div><dt>교육 문의</dt><dd><a href="tel:041-352-3773">041-352-3773</a></dd></div>
+      <div><dt>문자 상담</dt><dd><a href="sms:010-9320-2308">010-9320-2308</a></dd></div>
+      <div><dt>운영 시간</dt><dd>11:00 ~ 24:00</dd></div>
+    </dl>
+  </div>
+  <p class="copy">© 스마트러닝센터학원</p>
+</footer>
+
+<div class="bar" aria-label="빠른 상담">
+  <a class="o" href="tel:041-352-3773">전화 상담</a>
+  <a class="b" href="sms:010-9320-2308">문자 상담</a>
+</div>
+
+<script>
+{
+  const way = `
+    <div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ff7a1f" opacity=".2"/><circle cx="17" cy="19" r="6" fill="#1b3358"/><circle cx="32" cy="21" r="5" fill="#ff7a1f"/><path d="M6 38q11-15 22 0" fill="#1b3358"/><path d="M24 38q8-12 17 0" fill="#ff7a1f"/></svg>
+      <section><b>개인 지도</b><p class="wt">과외처럼, 우리 아이 한 명에게 집중해요</p>
+        <ul><li>학생마다 진도와 약한 부분을 따로 살펴요</li><li>모르는 건 그 자리에서 묻고 바로 풀어요</li><li>실력에 맞춰 교재와 속도를 조절해요</li></ul></section></div>
+    <div><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1a3ad6" opacity=".15"/><circle cx="13" cy="21" r="5" fill="#1b3358"/><circle cx="24" cy="17" r="5" fill="#4ff0c4"/><circle cx="35" cy="21" r="5" fill="#1b3358"/><path d="M4 38q9-13 18 0" fill="#1b3358"/><path d="M15 36q9-14 18 0" fill="#33c9a0"/><path d="M26 38q9-13 18 0" fill="#1b3358"/></svg>
+      <section><b>그룹 지도</b><p class="wt">친구와 함께라서 더 꾸준하게 공부해요</p>
+        <ul><li>비슷한 수준의 친구들과 같은 목표로 배워요</li><li>서로 묻고 설명하며 배운 내용을 다져요</li><li>함께 공부하며 학습 습관을 길러요</li></ul></section></div>`;
+  document.querySelectorAll('[data-way]').forEach(el => el.innerHTML = way);
+
+
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+  const show = t => tabs.forEach(b => {
+    const on = b === t;
+    b.setAttribute('aria-selected', on);
+    b.tabIndex = on ? 0 : -1;
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => show(b));
+    b.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const n = tabs[(i + d + tabs.length) % tabs.length];
+      show(n); n.focus();
+    });
+  });
+  show(tabs.find(b => b.getAttribute('aria-selected') === 'true'));
+}
+</script>
+</body>
+</html>
